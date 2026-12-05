@@ -1,0 +1,25 @@
+Variables (3 Questions)
+Easy
+Q1. Student Information
+
+Create variables to store:
+- Your name
+- Your age
+- Your college name
+Print all three variables.
+
+Q2. Two Numbers
+
+Create two variables:
+- a = 15
+- b = 25
+Print both numbers and their sum.
+
+Q3. Swap Variables
+
+Create two variables:
+- x = 10
+- y = 20
+Swap their values so that x = 20 and y = 10.
+
+Print both variables.

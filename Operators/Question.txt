@@ -1,0 +1,52 @@
+Operators (7 Questions)
+Easy
+Q4. Addition (+)
+
+Take two numbers, a = 20 and b = 10.
+
+Print their addition.
+
+Q5. Subtraction (-)
+
+Take two numbers, a = 50 and b = 25.
+
+Print their subtraction.
+
+Q6. Multiplication (*)
+
+Take two numbers, a = 12 and b = 5.
+
+Print their multiplication.
+
+Q7. Division (/)
+
+Take two numbers, a = 100 and b = 4.
+
+Print their division.
+
+Q8. Modulus (%)
+
+Take a = 17 and b = 5.
+
+Find the remainder using the modulus operator.
+
+Q9. Comparison Operators
+
+Take two variables:
+- a = 15
+- b = 20
+Print the results of:
+- a > b
+- a < b
+- a == b
+- a != b
+Q10. Logical Operators
+
+Take three variables:
+- age = 20
+- marks = 75
+- attendance = 80
+Check these conditions using logical operators:
+1. Is age greater than 18 AND marks greater than 60?
+2. Is marks greater than 90 OR attendance greater than 75?
+3. Is NOT age greater than 18?
